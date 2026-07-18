@@ -916,6 +916,7 @@ def drag_to_select_in_page(page, start_x, start_y, end_x, end_y):
     page.mouse.down(button="left")
     time.sleep(0.05)
     page.mouse.move(end_x, end_y, steps=16)
+    page.mouse.move(end_x, end_y)
     time.sleep(0.12)
     page.mouse.up(button="left")
 
